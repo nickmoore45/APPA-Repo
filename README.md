@@ -38,3 +38,5 @@ Coming soon!
 - Google for calendar integration
 - Spotify for music streaming
 - Telegram for messaging capabilities
+
+- verify push pipeline
